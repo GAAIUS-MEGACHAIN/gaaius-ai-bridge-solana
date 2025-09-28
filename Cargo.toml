@@ -1,0 +1,6 @@
+[package]
+name = "gaaius-ai-bridge-solana"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
